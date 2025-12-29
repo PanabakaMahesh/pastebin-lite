@@ -1,5 +1,5 @@
-import { getPaste, updatePaste } from '@/lib/db';
 import { NextResponse } from 'next/server';
+import { getPaste, updatePaste } from '../../../../lib/db';
 
 export async function GET(request, { params }) {
   const { id } = params;

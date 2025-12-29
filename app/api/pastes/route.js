@@ -1,6 +1,6 @@
-import { createPaste } from '@/lib/db';
 import { nanoid } from 'nanoid';
 import { NextResponse } from 'next/server';
+import { createPaste } from '../../../lib/db';
 
 export async function POST(request) {
   try {

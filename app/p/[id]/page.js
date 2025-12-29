@@ -1,5 +1,5 @@
-import { getPaste, updatePaste } from '@/lib/db';
 import { notFound } from 'next/navigation';
+import { getPaste, updatePaste } from '../../../lib/db';
 
 export default async function PastePage({ params }) {
   // In Next.js 15, params is a Promise, so we must await it
